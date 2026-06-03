@@ -1,0 +1,15 @@
+**pycache**/
+.ipynb_checkpoints/
+
+venv/
+.env/
+
+*.pyc
+*.pyo
+
+.DS_Store
+
+train.csv
+test.csv
+
+submission.csv
